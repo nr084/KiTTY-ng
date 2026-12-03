@@ -39,7 +39,7 @@ Sign in with a password, SSH key, or agent. Set your private key in the SSH auth
 
 ## File transfers
 
-Use the upload and download commands in the terminal menu. In a connected SSH session, send files copied in the file manager with Ctrl+V on Windows or Linux, or ⌘V on macOS. On Linux, the file manager needs to provide a URI list. On Windows, you can launch an installed copy of WinSCP for a separate file manager window.
+Use the upload and download commands in the terminal menu. To send files, select them in your file manager and press **Ctrl+C**, then switch to the active SSH terminal and press **Ctrl+V**. On macOS, use **⌘C** in Finder and **⌘V** in the terminal. On Linux, the file manager needs to provide a URI list. On Windows, you can launch an installed copy of WinSCP for a separate file manager window.
 
 ![File transfer settings](screenshots/transfer-en.png)
 
