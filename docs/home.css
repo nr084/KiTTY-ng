@@ -39,3 +39,10 @@ footer{justify-content:space-between;border-top:1px solid var(--line);padding-bl
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:1.7rem;padding-block:3rem 2rem}.features,.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.wrap{width:calc(100% - 2rem)}.navlinks>a:not(.language){display:none}.features,.gallery{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.workflow{display:grid;grid-template-columns:1.04fr 1fr;gap:clamp(1.25rem,4vw,3rem);align-items:center;margin-bottom:1.25rem;padding:clamp(1.2rem,4vw,2.4rem);background:linear-gradient(125deg,#18332f,var(--panel));border:1px solid var(--line);border-radius:1rem}
+.workflow h3{font-size:clamp(1.55rem,4vw,2.45rem)}
+.workflow ol{display:grid;gap:.55rem;padding-left:1.5rem}
+.workflow li::marker{color:var(--accent);font-weight:750}
+.workflow kbd{padding:.1em .33em;border:1px solid var(--line);border-radius:.3em;background:var(--background);color:var(--text);white-space:nowrap}
+@media(max-width:850px){.workflow{grid-template-columns:1fr}}

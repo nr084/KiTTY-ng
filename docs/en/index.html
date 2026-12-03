@@ -17,7 +17,25 @@
 <div><p class="platform">Windows / macOS / Linux</p><h1>Your SSH sessions, in one place</h1><p class="intro">Open connections in tabs, keep saved profiles and quick commands handy, and transfer files directly from the client.</p><div class="actions"><a class="primary" href="https://github.com/nr084/KiTTY-ng/releases/latest">Download on GitHub ↗</a><a href="https://github.com/nr084/KiTTY-ng/blob/main/docs/README.en.md">Documentation</a></div></div>
 <a class="preview" href="../screenshots/windows-tabs-en.png"><img fetchpriority="high" src="../screenshots/windows-tabs-en.png" alt="KiTTY-ng with SSH tabs on Windows"></a>
 </section>
-<section class="wrap section" id="features"><h2>Features</h2><div class="features"><article><h3>Sessions and tabs</h3><p>Organize saved connections in folders, search profiles, duplicate sessions, and drag tabs to reorder them.</p></article><article><h3>SSH and proxies</h3><p>Connect with passwords, keys, or an agent. Configure proxies and local, remote, or dynamic port forwarding.</p></article><article><h3>File transfers</h3><p>Upload and download over SFTP or SCP. Send copied files with Ctrl+V on Windows and Linux or ⌘V on Mac.</p></article><article><h3>Quick commands</h3><p>Give frequently used commands memorable names and select them from the terminal menu.</p></article><article><h3>Portable profiles</h3><p>Keep sessions and settings next to the app. Share a profile folder between Windows and macOS.</p></article><article><h3>Keys and tools</h3><p>Generate SSH keys with KiTTYgen, manage them with Kageant, and use Klink, Kscp, and Ksftp from the command line.</p></article></div></section>
+<section class="wrap section" id="features">
+<h2>What you can do with KiTTY-ng</h2>
+<div class="workflow">
+<div><h3>Copy a file. Paste it into the terminal.</h3><p>Send files directly from an active SSH session while you work in the terminal.</p>
+<ol><li>Select one or more files in File Explorer, Finder, or your Linux file manager and copy them.</li><li>Switch to the right KiTTY-ng tab and press <kbd>Ctrl</kbd>+<kbd>V</kbd> on Windows or Linux, or <kbd>⌘</kbd>+<kbd>V</kbd> on Mac.</li><li>KiTTY-ng sends the files using the current session’s transfer settings. Pasting text works as usual.</li></ol>
+<p>On Linux, the file manager must provide a URI list. You can also drag files onto the terminal or use the upload command in its menu.</p></div>
+<a class="preview" href="../screenshots/transfer-en.png"><img loading="lazy" src="../screenshots/transfer-en.png" alt="KiTTY-ng file transfer settings"></a>
+</div>
+<div class="features">
+<article><h3>Sessions in one window</h3><p>Duplicate connections, drag tabs to reorder them, and close them individually. On macOS and Linux, connect temporarily without saving a profile.</p></article>
+<article><h3>Quick commands</h3><p>Save up to 20 named commands for use across sessions. Disable Enter to review or edit the command in the terminal before running it.</p></article>
+<article><h3>Automation after sign-in</h3><p>Send commands and UTF-8 scripts after connecting. Set delays between lines and assign shortcuts to common actions.</p></article>
+<article><h3>Folders and search</h3><p>Organize saved profiles in nested folders, find a connection with quick search, and add notes to sessions.</p></article>
+<article><h3>Portable profiles</h3><p>Keep sessions, keys, and settings in a shared folder across platforms. Files inside the portable folder can use relative paths.</p></article>
+<article><h3>SSH and proxy profiles</h3><p>Connect with a password, key, or agent. Reuse shared proxy profiles and configure local, remote, or dynamic forwarding.</p></article>
+<article><h3>Terminal controls</h3><p>Open HTTP(S) links with Ctrl-click on Windows and macOS, lock terminal input, and review the connection event log.</p></article>
+<article><h3>Two languages and themes</h3><p>Choose English or Russian. On Windows, the client and graphical utilities support light, dark, and system themes.</p></article>
+<article><h3>Included tools</h3><p>Generate keys with KiTTYgen, manage them with Kageant, and work from the command line with Klink, Kscp, and Ksftp. On Windows, launch an installed copy of WinSCP from the session menu.</p></article>
+</div></section>
 <section class="wrap section" id="comparison"><h2>How PuTTY, KiTTY, and KiTTY-ng differ</h2>
 <div class="features">
 <article><h3>PuTTY</h3><p>Simon Tatham’s original project provides a terminal, SSH and Telnet, port forwarding, and companion tools for keys and file transfers.</p><a href="https://putty.software/">PuTTY website ↗</a></article>
