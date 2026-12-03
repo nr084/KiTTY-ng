@@ -1,33 +1,74 @@
-# KiTTY-ng documentation
+# KiTTY-ng user guide
 
-[Project](../README.en.md) | [Русский](README.md)
+[Project website](https://nr084.github.io/KiTTY-ng/en/) · [Русский](README.md) · [Download](https://github.com/nr084/KiTTY-ng/releases/latest)
 
-| Guide | Contents |
-| --- | --- |
-| [Interface themes](windows-themes.en.md) | System, light and dark themes for the client and utilities |
-| [Windows](windows.en.md) | Launch, language, utilities and transfers |
-| [macOS Universal](macos.en.md) | DMG, portable setup and shared Windows profiles |
-| [Linux · AppImage](linux.en.md) | AppImage, local Windows build and native validation |
-| [Compatibility](portable.en.md) | KiTTY migration, passwords, keys and relative paths |
-| [Builds](build.en.md) | Local Windows/macOS compilation and versions |
-| [kitty-ng-fs](../kitty-ng-fs/README.en.md) | Total Commander SFTP plugin for Windows x86/x64 |
+1. [Installation and first connection](#install)
+2. [Sessions and tabs](#sessions)
+3. [SSH, keys, and proxies](#ssh)
+4. [File transfers](#transfer)
+5. [Quick commands and automation](#commands)
+6. [Language, themes, and tools](#interface)
+7. [Portable profiles](#portable)
+8. [Total Commander plugin](#plugin)
 
-## Technical reports
+<a name="install"></a>
 
-The following reports are maintained in Russian or machine-readable JSON.
+## Installation and first connection
 
-- [Миграция KiTTY](migration.md) · [Матрица решений](kitty-migration-decisions.json) · [Аудит расширений](kitty-feature-audit.json).
-- [Матрица macOS](macos-migration.json) · [Исправления Windows](windows-fixes.md).
-- [Область проверки](validation.md) · [Аудит утилит PuTTY](putty-utilities-audit.json).
-- [Следующие задачи](planned.md).
+- **Windows.** Download the x64, x86, or ARM64 ZIP, extract it, and run the matching `kitty-ng-<architecture>.exe`.
+- **macOS 13+.** Download the Universal DMG for Intel and Apple Silicon, copy the app to a writable folder, and eject the image. If macOS blocks launch, use **System Settings → Privacy & Security → Open Anyway** for the verified package.
+- **Linux x86_64.** Make the AppImage executable with `chmod +x ./kitty-ng-*.AppImage`. If FUSE is unavailable, use the AppDir archive or the AppImage flag `--appimage-extract-and-run`.
 
-## Release history
+Select SSH, enter a hostname or IP address and the port (usually 22), then open the connection. Save the session under a name to use it again.
 
-- [0.85-5](releases/0.85-5.md) — WinSCP (Windows); synchronized release for all three platforms.
-- [0.85-4](releases/0.85-4.md) — Windows + macOS Universal + Linux.
-- [0.85-3](releases/0.85-3.md) — Windows + macOS Universal.
-- [0.85-2](releases/0.85-2.md).
-- [0.85-1](releases/0.85-1.md).
-- [Следующие изменения](releases/unreleased.md).
+<a name="sessions"></a>
 
-Older `0.85-test*` notes are retained as development history. Their filenames do not indicate current downloadable builds; choose packages from [GitHub Releases](https://github.com/nr084/kitty-ng/releases).
+## Sessions and tabs
+
+The Session page lets you create, load, update, and delete profiles. Group them into folders, find them with quick search, and add notes. **Duplicate Session** opens a separate connection. Drag tabs to reorder them. **Restart Session** reconnects the current session.
+
+![KiTTY-ng tabs on Windows](screenshots/windows-tabs-en.png)
+
+<a name="ssh"></a>
+
+## SSH, keys, and proxies
+
+Sign in with a password, SSH key, or agent. Set your private key in the SSH authentication settings. On a first connection or when a server key changes, verify the fingerprint with the administrator. Configure a proxy or use SSH tunnels for local, remote, or dynamic port forwarding.
+
+<a name="transfer"></a>
+
+## File transfers
+
+Use the upload and download commands in the terminal menu. In a connected SSH session, send files copied in the file manager with Ctrl+V on Windows or Linux, or ⌘V on macOS. On Linux, the file manager needs to provide a URI list. On Windows, you can launch an installed copy of WinSCP for a separate file manager window.
+
+![File transfer settings](screenshots/transfer-en.png)
+
+<a name="commands"></a>
+
+## Quick commands and automation
+
+Open **Window → Quick commands** and give each command a name and text. Enable Enter to run it immediately. With Enter disabled, review or edit the command before submitting it. Choose commands from the terminal submenu. Up to 20 entries are shared across the application and stored separately from profiles. Configure session-specific startup commands and scripts in the automation settings.
+
+![Quick command editor](screenshots/quick-commands-en.png)
+
+<a name="interface"></a>
+
+## Language, themes, and tools
+
+The interface is available in English and Russian. On Windows, use **Window → Appearance** to select the system, light, or dark theme. KiTTYgen generates and converts SSH keys, Kageant holds keys for authentication, Klink opens command-line connections, and Kscp and Ksftp handle command-line transfers.
+
+<a name="portable"></a>
+
+## Portable profiles
+
+Back up your settings before migrating. Keep `kitty.ini`, `Sessions`, `SshHostKeys`, and the keys you use in your chosen portable folder. Windows ZIPs include the `kitty-ng.portable` marker. On macOS, keep data alongside the `.app` or select a shared folder in the profile settings. References to keys, certificates, and certain profile files can be stored relative to the portable folder.
+
+<a name="plugin"></a>
+
+## Total Commander plugin
+
+KiTTY-ng FS ships as a separate ZIP for x86 and x64. Open the installer archive in Total Commander, then select your portable profile folder in the plugin settings in Network Neighborhood. You can also set the starting directory and default permissions for newly uploaded files. [Plugin documentation](../kitty-ng-fs/README.en.md).
+
+## Builds and history
+
+[Local builds](build.en.md) · [Compatibility and migration in Russian](migration.md) · [Release notes](releases/)
