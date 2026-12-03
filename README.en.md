@@ -1,5 +1,7 @@
 # KiTTY-ng
 
+[Project website](https://nr084.github.io/KiTTY-ng/en/)
+
 **SSH client, file transfers and portable sessions for Windows, macOS and Linux.**
 
 KiTTY-ng develops KiTTY's features on the modern **PuTTY 0.85** codebase. Manage connections, work in multiple tabs, transfer files, create SSH keys and automate everyday commands. English and Russian interfaces are built into the client and utilities.
